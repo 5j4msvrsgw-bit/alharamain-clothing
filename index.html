@@ -156,6 +156,27 @@ footer{
  font-size:12px;
  padding:5px 15px 22px;
 }
+
+/* NFC-style alternate preview */
+.nfc-preview{display:none;min-height:100vh;background:linear-gradient(160deg,#f4f8f7,#eaf3f0);padding:26px 16px;color:#183b3b}
+.nfc-page{width:100%;max-width:460px;margin:auto;text-align:center;font-family:Tahoma,Arial,sans-serif}
+.nfc-brand{background:#073f3d;border-radius:28px;padding:28px 20px 25px;color:#fff;box-shadow:0 14px 35px #073f3d24}
+.nfc-logo-wrap{width:108px;height:108px;margin:0 auto 15px;border-radius:26px;background:#fff;display:grid;place-items:center;overflow:hidden}
+.nfc-logo{width:100%;height:100%;object-fit:contain;padding:8px}
+.nfc-brand h1{font-size:27px;margin:0 0 9px;line-height:1.5;color:#fff}
+.nfc-tagline{font-size:14px;color:#d6ebe6;margin:0;line-height:1.9}
+.nfc-title{font-size:15px;color:#64817d;margin:25px 0 12px;font-weight:bold}
+.nfc-links{display:grid;gap:11px}
+.nfc-link{display:flex;align-items:center;justify-content:center;gap:11px;min-height:59px;padding:13px 17px;border-radius:18px;background:#fff;color:#087d79;text-decoration:none;font-size:17px;font-weight:bold;border:1px solid #dcebe7;box-shadow:0 5px 14px #073f3d08}
+.nfc-link.primary{background:#087d79;color:#fff;border-color:#087d79}
+.nfc-link.orange{background:#f58235;color:#fff;border-color:#f58235}
+.nfc-icon{font-size:22px}
+.nfc-social{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.nfc-social a{display:flex;flex-direction:column;align-items:center;gap:7px;background:#fff;border:1px solid #dcebe7;border-radius:17px;padding:15px 8px;color:#087d79;text-decoration:none;font-size:13px;font-weight:bold}
+.nfc-phone{display:inline-block;margin:22px 0 8px;color:#073f3d;font-size:17px;text-decoration:none}
+.nfc-footer{font-size:12px;color:#819390;margin:13px 0 4px}
+.nfc-back{display:inline-block;margin:0 auto 15px;padding:9px 16px;border-radius:22px;background:#fff;color:#087d79;text-decoration:none;font-size:13px;border:1px solid #dcebe7}
+
 </style>
 </head>
 
@@ -235,6 +256,49 @@ footer{
 <footer>
  جميع الحقوق محفوظة © الحرمين للملابس
 </footer>
+
+
+<div id="nfc-preview" class="nfc-preview">
+ <main class="nfc-page">
+  <a class="nfc-back" href="./">العودة للموقع الحالي ←</a>
+  <header class="nfc-brand">
+   <div class="nfc-logo-wrap"><img class="nfc-logo" src="IMG_1906.jpeg" alt="شعار الحرمين"></div>
+   <h1>الحرمين للملابس</h1>
+   <p class="nfc-tagline">كل اختياراتك في مكان واحد<br>تصفح، تواصل، واعرف مكاننا بسهولة</p>
+  </header>
+  <p class="nfc-title">تصفح الأقسام</p>
+  <section class="nfc-links">
+   <a class="nfc-link primary" href="https://t.me/+jMdrRhoEv6c0YzE0" target="_blank" rel="noopener"><span class="nfc-icon">👗</span> القسم الحريمي</a>
+   <a class="nfc-link" href="https://t.me/merokard" target="_blank" rel="noopener"><span class="nfc-icon">👕</span> القسم الرجالي والأطفالي</a>
+   <a class="nfc-link" href="https://t.me/Gardellharmenseefy" target="_blank" rel="noopener"><span class="nfc-icon">🔥</span> التصفيات والعروض</a>
+  </section>
+  <p class="nfc-title">تواصل معانا وزورنا</p>
+  <section class="nfc-links">
+   <a class="nfc-link primary" href="https://wa.me/201128441332" target="_blank" rel="noopener"><span class="nfc-icon">💬</span> تواصل عبر واتساب</a>
+   <a class="nfc-link orange" href="https://ipn.eg/C/Q/marwanelkardose/instapay?ISIGN=23052603MEQCICPYPb/6ORQGGWQwz09acJVKL5795BO2ylH7WRNu5yeKAiAmux/dD0saRCwqauE4q/LxnqbACCrSdmFuBydBiFFuTg==" target="_blank" rel="noopener"><span class="nfc-icon">💳</span> الدفع عبر إنستا باي</a>
+   <a class="nfc-link" href="https://maps.app.goo.gl/DwN671w7LtEeJ2FE6?g_st=ic" target="_blank" rel="noopener"><span class="nfc-icon">📍</span> موقعنا على الخريطة</a>
+   <a class="nfc-link" href="https://g.page/r/CSt5UZWmrLCfEBM/review" target="_blank" rel="noopener"><span class="nfc-icon">⭐</span> قيّم تجربتك معانا</a>
+  </section>
+  <p class="nfc-title">تابعنا على منصات التواصل</p>
+  <nav class="nfc-social">
+   <a href="https://t.me/+jMdrRhoEv6c0YzE0" target="_blank" rel="noopener"><span class="nfc-icon">✈️</span> تليجرام</a>
+   <a href="https://www.facebook.com/Marwanalkurdose" target="_blank" rel="noopener"><span class="nfc-icon">f</span> فيسبوك</a>
+   <a href="https://www.tiktok.com/@marwan302" target="_blank" rel="noopener"><span class="nfc-icon">♪</span> تيك توك</a>
+  </nav>
+  <a class="nfc-phone" href="tel:01128441332">01128441332</a>
+  <footer class="nfc-footer">جميع الحقوق محفوظة © الحرمين للملابس</footer>
+ </main>
+</div>
+<script>
+(function(){
+ if(new URLSearchParams(window.location.search).get('preview')==='1'){
+  document.body.querySelectorAll(':scope > *:not(#nfc-preview)').forEach(function(el){el.style.display='none';});
+  document.getElementById('nfc-preview').style.display='block';
+  document.body.style.background='#eaf3f0';
+  document.documentElement.style.background='#eaf3f0';
+ }
+})();
+</script>
 
 </body>
 </html>
